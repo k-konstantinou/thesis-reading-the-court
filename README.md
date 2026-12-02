@@ -1,8 +1,11 @@
 # Reading the Court
  
 **Gaussian process classification for shot-make probability in basketball**
-BSc Artificial Intelligence thesis · Radboud University · June 2026
+
+BSc Artificial Intelligence thesis · Radboud University · June 2026  
 Supervisors: Dr. Max Hinne, David Leeftink
+
+📄 **[Read the thesis (PDF)](reading-the-court.pdf)**
 
  
 ---
@@ -41,7 +44,7 @@ How likely is a given player to make a shot from a given spot on the court? Most
 - **H2, low-data robustness: not supported.** On rookie seasons, the GP stays about as stable as a shrinkage baseline rather than degrading more gracefully. Unregularised logistic RBF is the one that breaks down at small sample sizes.
 - **H3, context helps: for players with varied shot types.** Context improves log loss for LeBron and Durant but not Curry, and the gain is driven almost entirely by whether the shot was a dunk. Across 30 players, context helps 23/30, mostly interior scorers.
 - **Honest caveat:** discrimination is weak for every model (best ROC-AUC ≈ 0.71). Location and light context explain only a small part of whether a shot goes in, especially for perimeter shooters.
-Full results, limitations and discussion are in the [thesis](paper/reading-the-court.pdf).
+Full results, limitations and discussion are in the [thesis](reading-the-court.pdf).
  
 ## Repository layout
  
@@ -51,7 +54,6 @@ results/    saved metrics (CSV) and figures for every experiment
   full/        H1 + H3, three focal players
   h2_limited/  H2 rookie-season experiment
   broad/       30-player generalisation study
-paper/      thesis PDF
 *.py        pipeline scripts (run from the repo root)
 ```
  
